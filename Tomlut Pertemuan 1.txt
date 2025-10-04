@@ -1,3 +1,4 @@
 Nama	: Tolut
 NPM	: 5520124031
 Kelas	: IF A 25
+hobi	: Gambar
